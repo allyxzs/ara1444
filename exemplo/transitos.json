@@ -1,0 +1,6 @@
+{
+  "period_days": 10,
+  "amplitude_min": 12,
+  "depth_ppm": 8000,
+  "n_transits": 24
+}
